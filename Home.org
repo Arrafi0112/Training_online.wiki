@@ -6,6 +6,36 @@ Berikut langkah langkahnya:
 
 [[https://github.com/Arrafi0112/Training_online/blob/main/1.png]]
 
-2. 
+2. Kemudian masukan username dan password untuk akun yang akan dibuat, jangan lupa untuk mencentang pada bagian email preferences.
 
 [[https://github.com/Arrafi0112/Training_online/blob/main/2.png]]
+
+3. Lakukan verifikasi bahwa anda bukan robot.
+
+[[https://github.com/Arrafi0112/Training_online/blob/main/3.png]]
+
+4. Selanjutnya klik *Create account*
+
+[[https://github.com/Arrafi0112/Training_online/blob/main/4.png]]
+
+5. Klik kolom yang sesuai pekerjaan yang anda lakukan.
+
+[[https://github.com/Arrafi0112/Training_online/blob/main/5.png]]
+
+6. Kemudian anda akan ditanya seberapa pengalaman anda dalam pemrograman, klik yang sesuai pengalaman anda.
+
+[[https://github.com/Arrafi0112/Training_online/blob/main/6.png]]
+
+7. Pilih rencana kalian untuk menggunakan layanan GitHub.
+
+[[https://github.com/Arrafi0112/Training_online/blob/main/7.png]]
+
+8. Selanjutnya masukan ketertarikan anda fungsinya untuk menghubungkan anda dengan komunitas dan projek yang sesuai dengan ketertarikan anda.
+
+[[https://github.com/Arrafi0112/Training_online/blob/main/8.png]]
+
+9. Lakukan verifikasi email dengan membuka email verifikasi yang telah dikirim oleh githubnya.
+
+[[https://github.com/Arrafi0112/Training_online/blob/main/10.png]]
+
+10.
