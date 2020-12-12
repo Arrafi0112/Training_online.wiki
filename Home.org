@@ -38,4 +38,10 @@ Berikut langkah langkahnya:
 
 [[https://github.com/Arrafi0112/Training_online/blob/main/10.png]]
 
-10.
+10. Kemudian pilih yang apa lakukan pertamanya, pilih sesuai kebutuhan dan bagian ini saya memilih *Create a repository*
+
+[[https://github.com/Arrafi0112/Training_online/blob/main/11.png]]
+
+11. Berinama pada repository yang akan dibuat kemudian pilih opsi *Public* (semua orang bisa melihat repository anda) atau *Private* (hanya orang tertentu yang dapat melihat repository anda)
+
+[[https://github.com/Arrafi0112/Training_online/blob/main/12.png]]
