@@ -1,0 +1,3 @@
+# Tutorial membuat akun GitHub
+GitHub adalah layanan hos web bersama untuk proyek pengembangan perangkat lunak yang menggunakan sistem kendali versi Git dan layanan hosting internet. Hal ini banyak digunakan untuk kode komputer.
+![](https://github.com/Arrafi0112/Training_online/blob/main/1.png)
