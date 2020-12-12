@@ -4,4 +4,3 @@ GitHub adalah layanan hos web bersama untuk proyek pengembangan perangkat lunak 
 
 1. Masuk ke link www.github.com 
 
-![](https://github.com/Arrafi0112/Training_online/blob/main/1.png)
