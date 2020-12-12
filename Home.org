@@ -45,3 +45,9 @@ Berikut langkah langkahnya:
 11. Berinama pada repository yang akan dibuat kemudian pilih opsi *Public* (semua orang bisa melihat repository anda) atau *Private* (hanya orang tertentu yang dapat melihat repository anda)
 
 [[https://github.com/Arrafi0112/Training_online/blob/main/12.png]]
+
+12. Kemudian pilih format inisial untuk repository anda setelah itu klik *Create repository*
+
+[[https://github.com/Arrafi0112/Training_online/blob/main/13.png]]
+
+Cukup itu saja tutorial dari saya, sekian terima kasih
