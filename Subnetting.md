@@ -204,7 +204,7 @@ prefix /27 mewakili angka 32 dan disebelahnya masih ada angka 64 dan 128 maka su
 * Subnetmask     = 255.255.255.(256-128)
                  = 255.255.255.128
 
-10. 192.168.15.1
+10. 192.168.15.1/29
 * Host seluruh  = 2^(32-29) 
                 = 2^3
                 = 8
