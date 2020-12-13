@@ -85,4 +85,19 @@ contoh:
 /27
 prefix /27 mewakili angka 32 dan disebelahnya masih ada angka 64 dan 128 maka subnetmasknya: 32+64+128=224 dan karena prefix /27 mewakili ankga 32 maka jumlah hostnya adalah 32.
 
- 
+# Soal&Jawaban
+
+1.  192.168.3.5/25
+*Host seluruh= 2^32-25
+             = 2^7
+             = 128
+*
+2.  192.168.5.2/26
+3.  192.168.50.2/27
+4.  192.168.4.1/25
+5.  192.168.6.2/30
+6.  192.168.10.1/26
+7.  192.168.20.1/28
+8.  192.168.10.1/29
+9.  192.168.4.1/25
+10. 192.168.15.1/29
