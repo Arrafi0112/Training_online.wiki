@@ -87,17 +87,135 @@ prefix /27 mewakili angka 32 dan disebelahnya masih ada angka 64 dan 128 maka su
 
 # Soal&Jawaban
 
-1.  192.168.3.5/25
-*Host seluruh= 2^32-25
-             = 2^7
-             = 128
-*
-2.  192.168.5.2/26
-3.  192.168.50.2/27
-4.  192.168.4.1/25
-5.  192.168.6.2/30
-6.  192.168.10.1/26
-7.  192.168.20.1/28
-8.  192.168.10.1/29
-9.  192.168.4.1/25
-10. 192.168.15.1/29
+1. 192.168.3.5/25
+* Host seluruh   = 2^(32-25)
+                 = 2^7
+                 = 128
+* IP Network     = 192.168.3.0 
+* IP Broadcast   = 192.168.3.127
+* IP Host min    = 192.168.3.1
+* IP Host max    = 192.168.3.126
+* Host aktif     = 128-2
+                 = 126
+* Subnetmask     = 255.255.255.(256-128)
+                 = 255.255.255.128
+
+2. 192.168.5.2/26
+* Host seluruh   = 2^(32-26) 
+                 = 2^6
+                 = 64
+* IP Network     = 192.168.5.0
+* IP Broadcast   = 192.168.5.63
+* IP Host min    = 192.168.5.1
+* IP Host max    = 192.168.5.62
+* Host aktif     = 64-2
+                 = 62
+* Subnetmask     = 255.255.255.(256-64)
+                 =255.255.255.192
+
+3. 192.168.50.2/27
+* Host seluruh    = 2^(32-27)
+                  = 2^5
+                  = 32
+* IP Network      = 192.168.50.0 
+* IP Broadcast    = 192.168.50.31
+* IP Host min     = 192.168.50.1
+* IP Host max     = 192.168.50.30
+* Host aktif      = 32-2
+                  = 30
+* Subnetmask      = 255.255.255.(256-32)
+                  = 255.255.255.224
+
+4. 192.168.4.1/25
+* Host seluruh   = 2^(32-25) 
+                 = 2^7
+                 = 128
+* IP Network     = 192.168.4.0 
+* IP Broadcast   = 192.168.4.127
+* IP Host min    = 192.168.4.1
+* IP Host max    = 192.168.4.126
+* Host aktif     = 128-2
+                 = 126
+* Subnetmask     = 255.255.255.(256-128)
+                 = 255.255.255.128
+
+5. 192.168.6.2/30
+* Host seluruh   = 2^(32-30)
+                 = 2^2
+                 = 4
+* IP Network     = 192.168.6.0 
+* IP Broadcast   = 192.168.6.3
+* IP Host min    = 192.168.3.1
+* IP Host max    = 192.168.3.2
+* Host aktif     = 4-2
+                 = 2
+* Subnetmask     = 255.255.255.(256-4)
+                 = 255.255.255.252
+
+6. 192.168.10.1/26
+* Host seluruh    = 2^(32-26) 
+                  = 2^6
+                  = 64
+* IP Network      = 192.168.10.0
+* IP Broadcast    = 192.168.10.63
+* IP Host min     = 192.168.10.1
+* IP Host max     = 192.168.10.62
+* Host aktif      = 64-2
+                  = 62
+* Subnetmask      = 255.255.255.(256-64)
+                  =255.255.255.192
+
+7. 192.168.20.1/28
+* Host seluruh    = 2^(32-28) 
+                  = 2^4 
+                  = 16
+* IP Network      = 192.168.20.0
+* IP Broadcast    = 192.168.20.15
+* IP Host min     = 192.168.5.1
+* IP Host max     = 192.168.5.14
+* Host aktif      = 16-2
+                  = 14
+* Subnetmask      = 255.255.255.(256-16)
+                  = 255.255.255.240
+
+8. 192.168.10.1/29
+* Host seluruh    = 2^(32-29) 
+                  = 2^3
+                  = 8
+* IP Network      = 192.168.10.0
+* IP Broadcast    = 192.168.10.7
+* IP Host min     = 192.168.10.1
+* IP Host max     = 192.168.10.6
+* Host aktif      = 8-2
+                  = 6
+* Subnetmask      = 255.255.255.(256-8)
+                  =255.255.255.248
+
+9. 192.168.4.1/25
+* Host seluruh   = 2^(32-25) 
+                 = 2^7
+                 = 128
+* IP Network     = 192.168.4.0 
+* IP Broadcast   = 192.168.4.127
+* IP Host min    = 192.168.4.1
+* IP Host max    = 192.168.4.126
+* Host aktif     = 128-2
+                 = 126
+* Subnetmask     = 255.255.255.(256-128)
+                 = 255.255.255.128
+
+10. 192.168.15.1
+* Host seluruh  = 2^(32-29) 
+                = 2^3
+                = 8
+* IP Network    = 192.168.15.0
+* IP Broadcast  = 192.168.15.7
+* IP Host min   = 192.168.15.1
+* IP Host max   = 192.168.15.6
+* Host aktif    = 8-2
+                = 6
+* Subnetmask    = 255.255.255.(256-8)
+                =255.255.255.248
+
+Sekian materi dari saya, apabila ada kekurangan mohon dimaafkan karena saya juga masih belajar.
+bye bye
