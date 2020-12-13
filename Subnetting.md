@@ -75,5 +75,14 @@ Rumus rumus yang digunakan untuk menghitung subnetting
 256 - (Jumlah Host seluruh)
 * Subnetmask ini yang akan diubah menjadi prefix yang sering kita temui dan prefix itu adalah notasi dari Network ID oleh karena itu dikurang dengan jumlah host seluruh.
 
+4. Rumus jari
 Selain menggunakan rumus yang diatas ada juga rumus lain yaitu rumus menggunakan ruas jari jari tangan.
 [[https://github.com/Arrafi0112/Training_online/blob/main/Rumus%20jari.jpg]]
+
+Pada gambar diatas, angka yang berada diatas garis melengkung atau angka yang berada pada ketiga ruas jari adalah prefix dan angka yang dibawah garis melengkung adalah jumlah host seluruh. Cara penghitungan subnetmasknya: setiap angka diruas ruas jari mewakili angka yang dibawah lengkungan jika disebelah kirinya masih ada angka yang diwakili juga maka harus dijumlah sampai ujung.
+
+contoh:
+/27
+prefix /27 mewakili angka 32 dan disebelahnya masih ada angka 64 dan 128 maka subnetmasknya: 32+64+128=224 dan karena prefix /27 mewakili ankga 32 maka jumlah hostnya adalah 32.
+
+ 
