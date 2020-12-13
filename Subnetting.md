@@ -72,4 +72,8 @@ Rumus rumus yang digunakan untuk menghitung subnetting
 * Sama seperti rumus sebelumnya hanya saja dikurang 2. Kenapa dikurang 2? karena pada subnetting itu ada IP Network dan IP Broadcast yang tidak bisa digunakan untuk menjadi host aktif.
 
 3. Menghitung jumlah subnetmask
+256 - (Jumlah Host seluruh)
+* Subnetmask ini yang akan diubah menjadi prefix yang sering kita temui dan prefix itu adalah notasi dari Network ID oleh karena itu dikurang dengan jumlah host seluruh.
 
+Selain menggunakan rumus yang diatas ada juga rumus lain yaitu rumus menggunakan ruas jari jari tangan.
+[[https://github.com/Arrafi0112/Training_online/blob/main/Rumus%20jari.jpg]]
