@@ -14,7 +14,7 @@ Berikut langkah langkahnya:
 
 [[https://github.com/Arrafi0112/Training_online/blob/main/3.png]]
 
-4. Selanjutnya klik *Create account*
+4. Selanjutnya klik **Create account**
 
 [[https://github.com/Arrafi0112/Training_online/blob/main/4.png]]
 
@@ -38,15 +38,15 @@ Berikut langkah langkahnya:
 
 [[https://github.com/Arrafi0112/Training_online/blob/main/10.png]]
 
-10. Kemudian pilih yang apa lakukan pertamanya, pilih sesuai kebutuhan dan bagian ini saya memilih *Create a repository*
+10. Kemudian pilih yang apa lakukan pertamanya, pilih sesuai kebutuhan dan bagian ini saya memilih **Create a repository**
 
 [[https://github.com/Arrafi0112/Training_online/blob/main/11.png]]
 
-11. Berinama pada repository yang akan dibuat kemudian pilih opsi *Public* (semua orang bisa melihat repository anda) atau *Private* (hanya orang tertentu yang dapat melihat repository anda)
+11. Berinama pada repository yang akan dibuat kemudian pilih opsi **Public** (semua orang bisa melihat repository anda) atau **Private** (hanya orang tertentu yang dapat melihat repository anda)
 
 [[https://github.com/Arrafi0112/Training_online/blob/main/12.png]]
 
-12. Kemudian pilih format inisial untuk repository anda setelah itu klik *Create repository*
+12. Kemudian pilih format inisial untuk repository anda setelah itu klik **Create repository**
 
 [[https://github.com/Arrafi0112/Training_online/blob/main/13.png]]
 
