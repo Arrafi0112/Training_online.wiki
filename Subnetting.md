@@ -54,6 +54,22 @@ Prefix length : /24
 
 # Perhitungan pada subnetting
 
-Yang dihitung pada subnetting
-1.
+Proses yang dilakukan ketika subnetting
+1. Menentukan Host seluruh
+2. Menentukan IP Network
+3. Menentukan IP Broadcast
+4. Menentukan Host aktif
+5. Menentukan range IP
+6. Menentukan subnetmask
+
+Rumus rumus yang digunakan untuk menghitung subnetting
+1. Menghitung jumlah host seluruh
+2^(32-(CIDR/Prefix))=
+* kenapa 32 - CIDR atau prefix? pada subnetmask terdiri dari Network ID dan Host ID dan maka dari itu jika ingin mencari jumlah seluruh host diharuskan mengetahui jumlah Host ID, karena itu 32 (subnetmask) dikurang oleh prefix yang adalah notasi dari Network ID.
+
+2. Menghitung jumlah host aktif
+2^(32-(CIDR/Prefix)-2 atau Jumlah host seluruh - 2
+* Sama seperti rumus sebelumnya hanya saja dikurang 2. Kenapa dikurang 2? karena pada subnetting itu ada IP Network dan IP Broadcast yang tidak bisa digunakan untuk menjadi host aktif.
+
+3. Menghitung jumlah subnetmask
 
