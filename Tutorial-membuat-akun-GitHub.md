@@ -1,4 +1,4 @@
-# Tutorial membuat akun GitHub
+# Apa itu GitHub?
 
 GitHub adalah layanan hos web bersama untuk proyek pengembangan perangkat lunak yang menggunakan sistem kendali versi Git dan layanan hosting internet. Hal ini banyak digunakan untuk kode komputer. Biasanya digunakan oleh perusahaan atau programmer untuk menyimpan atau mensharing hasil kerjanya.
 Berikut langkah langkahnya:
