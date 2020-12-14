@@ -2,7 +2,7 @@
 
 GitHub adalah layanan hos web bersama untuk proyek pengembangan perangkat lunak yang menggunakan sistem kendali versi Git dan layanan hosting internet. Hal ini banyak digunakan untuk kode komputer. Biasanya digunakan oleh perusahaan atau programmer untuk menyimpan atau mensharing hasil kerjanya.
 Berikut langkah langkahnya:
-1. Masuk ke link  [[https://github.com/][Github]] kemudian masukan email yang anda gunakan.
+1. Masuk ke link  [Github](www.github.com) kemudian masukan email yang anda gunakan.
 
 [[https://github.com/Arrafi0112/Training_online/blob/main/1.png]]
 
