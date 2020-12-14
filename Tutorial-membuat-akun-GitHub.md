@@ -6,6 +6,8 @@ Berikut langkah langkahnya:
 
 [[https://github.com/Arrafi0112/Training_online/blob/main/1.png]]
 
+[[https://drive.google.com/file/d/1eZUSqzjy8JUQxs07Pi4lzs59iPt3Buu0/view?usp=sharing]]
+
 2. Kemudian masukan username dan password untuk akun yang akan dibuat, jangan lupa untuk mencentang pada bagian email preferences.
 
 [[https://github.com/Arrafi0112/Training_online/blob/main/2.png]]
