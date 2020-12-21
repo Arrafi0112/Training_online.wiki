@@ -18,9 +18,11 @@ VirtualBox adalah perangkat lunak virtualisasi, yang dapat digunakan untuk menge
 # Langkah-langkah penginstallan
 1. Buka aplikasi VirtualBoxnya 
 
-[[https://www.blogger.com/blog/post/edit/4556548630892810080/4846770320353074432#]]
+[[https://1.bp.blogspot.com/-tDbMT3MHeMY/X99CBPZTMPI/AAAAAAAAMjI/TxZXH82nbJsR2xDRTzw7iJy3RiX50maYQCLcBGAsYHQ/s0/1.png]]
 
 2. Kemudian buat virtual machine yang baru
+
+
 
 3. Berinama filenya selanjutnya pastikan tipenya adalah "linux" dan versinya adalah "debian" 32/64 bitnya itu tergantung spesifikasi device yang digunakan.
 
