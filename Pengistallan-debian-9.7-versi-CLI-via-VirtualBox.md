@@ -1,21 +1,21 @@
 Halo kawan kawan pada kali ini saya akan menjelaskan cara penginstallan sistem operasi debian menggunakan aplikasi virtualbox, sebelum memulainya saya akan menjelaskan tentang beberapa hal yang terkait dengan materi kali ini.
 
-##  Apa itu debian?
+#  Apa itu debian?
 Debian adalah sistem operasi komputer yang tersusun dari paket-paket perangkat lunak yang dirilis sebagai perangkat lunak bebas dan terbuka dengan lisensi mayoritas GNU General Public License dan lisensi perangkat lunak bebas lainnya.
 
 Versi pertamanya diluncurkan pada 1996. Sistem operasi yang satu ini memiliki keunikan pada nama kodenya yang diambil dari karakter di film Toy Story seperti Buzz, Rex, Bo, dan lain-lain.
 
-##  CLI itu apa sih?
+#  CLI itu apa sih?
 CLI adalah program yang memungkinkan pengguna mengetik perintah teks yang memerintahkan komputer untuk melakukan tugas tertentu, CLI itu akronim dari Command line interface.
 
-## VirtualBox
+# VirtualBox
 VirtualBox adalah perangkat lunak virtualisasi, yang dapat digunakan untuk mengeksekusi sistem operasi "tambahan" di dalam sistem operasi "utama". Sebagai contoh, jika seseorang mempunyai sistem operasi MS Windows yang terpasang di komputernya, maka seseorang tersebut dapat pula menjalankan sistem operasi lain yang diinginkan di dalam sistem operasi MS Windows.
 
 # Alat-alat yang digunakan pada penginstallan debian 9.7
 * VirtualBox
 * Debian 9.7
 
-#Langkah-langkah penginstallan
+# Langkah-langkah penginstallan
 1. Buka aplikasi VirtualBoxnya 
 
 2. Kemudian buat virtual machine yang baru
@@ -91,3 +91,6 @@ VirtualBox adalah perangkat lunak virtualisasi, yang dapat digunakan untuk menge
 37. pilih saja /dev/sda untuk grub boot loadernya.
 
 38. terakhir pilih saja "continue" jika pengistallan selesai.
+
+Sekian materi dari saya, bila ada kesalahan mohon dimaafkan karena saya juga masih belajar.
+bye - bye
