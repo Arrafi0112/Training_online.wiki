@@ -13,10 +13,12 @@ VirtualBox adalah perangkat lunak virtualisasi, yang dapat digunakan untuk menge
 
 # Alat-alat yang digunakan pada penginstallan debian 9.7
 * VirtualBox
-* Debian 9.7
+* Iso debian 9.7
 
 # Langkah-langkah penginstallan
 1. Buka aplikasi VirtualBoxnya 
+
+[[https://www.blogger.com/blog/post/edit/4556548630892810080/4846770320353074432#]]
 
 2. Kemudian buat virtual machine yang baru
 
@@ -93,4 +95,5 @@ VirtualBox adalah perangkat lunak virtualisasi, yang dapat digunakan untuk menge
 38. terakhir pilih saja "continue" jika pengistallan selesai.
 
 Sekian materi dari saya, bila ada kesalahan mohon dimaafkan karena saya juga masih belajar.
-bye - bye
+
+### bye - bye
