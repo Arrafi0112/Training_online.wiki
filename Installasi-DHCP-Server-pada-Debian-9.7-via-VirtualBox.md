@@ -78,7 +78,7 @@ Dynamic Host Configuration Protocol server akan membantu Anda mengecek apakah al
 
 [[https://1.bp.blogspot.com/-gb96mblEqTI/X99CLQBDBnI/AAAAAAAAMmM/Z4SHTPn-E4scSb415LEl2i-CAB-fLxJkwCLcBGAsYHQ/s320/56.png]]
 
-[[[[https://1.bp.blogspot.com/-zYGlC3zJZ0g/X99CLXrZ-4I/AAAAAAAAMmQ/m6YidAc8E-Ysu1pm8fmwgx9lwE_6z2jRACLcBGAsYHQ/s320/57.png]]]]
+[[https://1.bp.blogspot.com/-zYGlC3zJZ0g/X99CLXrZ-4I/AAAAAAAAMmQ/m6YidAc8E-Ysu1pm8fmwgx9lwE_6z2jRACLcBGAsYHQ/s320/57.png]]
 
 * Selanjutnya pilih menu "machine" lalu klik "reset".
 
