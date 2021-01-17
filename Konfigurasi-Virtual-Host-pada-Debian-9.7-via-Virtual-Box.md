@@ -1,8 +1,14 @@
-Tutorial membuat virtual host pada Debian 9.7 via VirtualBox
+# Apa itu Virtual Host?
 
-Apa itu Virtual Host
+metode hosting beberapa nama domain pada satu server. Ini memungkinkan satu server untuk berbagi sumber dayanya, seperti siklus memori dan prosesor, tanpa memerlukan semua layanan yang disediakan untuk menggunakan nama host yang sama.
 
-Apa itu Apache Web Server
+# Kenapa menggunakan Apache? 
+
+server web yang dapat dijalankan di banyak sistem operasi yang berguna untuk melayani dan memfungsikan situs web. Protokol yang digunakan untuk melayani fasilitas web/www ini menggunakan HTTP.
+
+# Apa yang dimaksud web server?
+
+
 
 langkah-langkah:
 
