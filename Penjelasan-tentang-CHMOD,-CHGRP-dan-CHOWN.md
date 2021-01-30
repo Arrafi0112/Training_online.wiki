@@ -1,8 +1,4 @@
-# CHMOD (Change Mode)
-
-CHMOD merupakan sebuah perintah untuk menambah dan mengurangi permission untuk mengakses file atau direktori.
-
-## Apa itu Permission
+# Apa itu Permission
 
 Permission adalah izin akses file baik itu melihat, mengubah dan mengeksekusi sebuah file, permission ini diberikan kepada user tertentu sesuai chmod yang digunakan.
 
@@ -23,7 +19,7 @@ Jika sebuah user memiliki seluruh permission maka ditulis rwx, jika user tidak m
 
 Gambar diatas adalah gambaran kasar tentang permission pada debian.
 
-## tingkatan user
+# Tingkatan user
 
 Tidak semua user mendapatkan semua permission karena ada yang user yang boleh mengaksesnya dan ada yang tidak boleh atau dibatasi untuk mencegah hal-hal yang tidak diinginkan.
 Ada 3 jenis user pada pembagian permission
@@ -37,13 +33,23 @@ User Group ini adalah user yang masuk ke dalam group yang sama dengan user owner
 3. User Other
 User Other merupakan user yang tidak memiliki hubungan group dengan user owner. Permission untuk user other ditulis dibagian terakhir (------rwx)
 
-### CHMOD menggunakan numeric.
+[[https://1.bp.blogspot.com/-M7tdmstDriU/YBU5SYOOT7I/AAAAAAAAM8M/DhIzrlQUrTwxj1ukeYZc3U03J-3c_L77QCLcBGAsYHQ/s320/chmod.jpg]]
+
+Gambaran tentang tingkatan user.
+
+# CHMOD (Change Mode)
+
+CHMOD merupakan sebuah perintah untuk menambah dan mengurangi permission untuk mengakses file atau direktori.
+
+## CHMOD menggunakan numeric.
 
 1. Buat lah direktori baru dan kemudian lihat permission defaultnya. 
 
 > mkdir pklonline(nama folder)
 
 > ls -lah
+
+[[https://1.bp.blogspot.com/-epN6SC45-3M/YBLV7z3SwFI/AAAAAAAAM44/-ubNN6VyQNsW03P1u-5R6tEOuDJ-XmLowCLcBGAsYHQ/s320/Screenshot_1.png]]
 
 Pada gambar diatas permission yang dimiliki folder defaultnya adalah rwxr-xr-x jika diubah ke angka menjadi 755 yang artinya user dapat dapat melakukan execute, write, read sedangkan user group dan other hanya bisa read (melihat) dan meng-execute (menjalankan).
 
@@ -53,6 +59,8 @@ Pada gambar diatas permission yang dimiliki folder defaultnya adalah rwxr-xr-x j
 
 > ls -lah
 
+[[https://1.bp.blogspot.com/-Xf478-98w_Y/YBLWBxC9e5I/AAAAAAAAM7c/MsCIghOcWrMyMi7boHjuhTGOmgI4R1A3wCLcBGAsYHQ/s320/Screenshot_9.png]]
+
 Akan terlihat perbedaannya pada bagian permission menjadi rwxr-xr-- yang artinya permission execute pada bagian other dihilangkan.
 
 3. untuk membuktikannya gunakan user lain selain user yang membuat direktori ini kemudian masuk ke direktori pklonline
@@ -60,6 +68,8 @@ Akan terlihat perbedaannya pada bagian permission menjadi rwxr-xr-- yang artinya
 > su pongo(nama user)
 
 > cd pklonline
+
+[[https://1.bp.blogspot.com/-wvz7qJCOMAY/YBLWBFsdeRI/AAAAAAAAM7M/JQgpMivvDPIwLcbaEOePr4AOHF33Hxe9QCLcBGAsYHQ/s320/Screenshot_5.png]]
 
 Sesuai penjelasan sebelumnya, other sudah tidak memiliki permission execute dengan kata lain user lain selain owner atau yang terdaftar dalam group tidak dapa mengakses direktori tersebut.
 
@@ -69,8 +79,9 @@ Sesuai penjelasan sebelumnya, other sudah tidak memiliki permission execute deng
 
 > chmod 755 pklonline
 
+[[https://1.bp.blogspot.com/-6Ccfpu4b4bk/YBLWBfRQhtI/AAAAAAAAM7Q/5lgpqesFNI4x1pQ_PcFXIB_fnhsN1denACLcBGAsYHQ/s320/Screenshot_6.png]]
 
-### CHMOD menggunakan u/g/o+x/w/r
+## CHMOD menggunakan u/g/o+x/w/r
 
 Langkah-langkah
 
@@ -80,6 +91,8 @@ Langkah-langkah
 
 >  ls -lah
 
+[[https://1.bp.blogspot.com/-kgZwECWPzAU/YBLV75fj_4I/AAAAAAAAM5A/bzTEGLDm8ow74Ep4CpMfC_6ED3aSWOb7QCLcBGAsYHQ/s320/Screenshot_10.png]]
+
 Permission yang dimiliki adalah rw-r--r-- jika diubah menjadi 644 yag artinya user dapat melihat(read) dan mengubah(write) file tersebut dan sedangkan group dan other hanya bisa melihat(read).
 
 2. Kemudian gunakan user lain dan ubah isi file tersebut.
@@ -88,6 +101,10 @@ Permission yang dimiliki adalah rw-r--r-- jika diubah menjadi 644 yag artinya us
 
 > nano cisco.txt
 
+[[https://1.bp.blogspot.com/-k3OqF_ua0oU/YBLV8eadxII/AAAAAAAAM5E/PkVmncNbK686OwLfjtY51zcsWXfhcacAwCLcBGAsYHQ/s320/Screenshot_12.png]]
+
+[[https://1.bp.blogspot.com/-A_IGJ0tGeMc/YBLV8nxGswI/AAAAAAAAM5I/0DgDusgwm7Q3lS85Lysw43hFA1FODxc-ACLcBGAsYHQ/s320/Screenshot_14.png]]
+
 3. Rubah file tersebut kemudian save, bisa dilihat bahwa user lain(other) tidak diberikan permission write untuk menyimpan hasil tulisan.
 
 4. Kembali lagi menggunakan user pemilik lalu gunakan perintah chmod yang hanya menambahkan permission write pada other.
@@ -95,6 +112,8 @@ Permission yang dimiliki adalah rw-r--r-- jika diubah menjadi 644 yag artinya us
 > su arrafi
 
 > chmod u+w cisco.txt
+
+
 
 5. Cek permissionnya apakah sudah terganti? pada gambar dibawah permission pada file tersebut sudah berganti yaitu di bagian terakhir menjadi rw-.
 
@@ -110,7 +129,7 @@ Permission yang dimiliki adalah rw-r--r-- jika diubah menjadi 644 yag artinya us
 
 File tersebut berhasil di edit karena permission dibagian other adalah rw- yaitu bisa melihat(read) dan mengubah(write).
 
-### CHMOD menggunakan recursive
+## CHMOD menggunakan recursive
 
 Langkah-langkah
 
