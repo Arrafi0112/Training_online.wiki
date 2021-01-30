@@ -117,7 +117,7 @@ Permission yang dimiliki adalah rw-r--r-- jika diubah menjadi 644 yag artinya us
 
 5. Cek permissionnya apakah sudah terganti? pada gambar dibawah permission pada file tersebut sudah berganti yaitu di bagian terakhir menjadi rw-.
 
-
+[[https://1.bp.blogspot.com/-WXh-SKIjx5Y/YBVgNncT0UI/AAAAAAAAM-Y/be4pUQrhakQOYbuyIOPglN7Ug02AA4A6QCLcBGAsYHQ/s320/llll.png]]
 
 6. Uji coba dengan akun lain kemudian edit file tersebut lalu save.
 
@@ -168,29 +168,31 @@ Ketika mengetikan perintah *ls -lah* maka group akan terlihat setelah owner, con
 
 Langkah-langkah
 
-1. Sebelum melakukan chgrp, buatlah grupnya terlebih dahulu.
+1. Login menggunakan super user atau root jika ingin melakukan chgrp.
+
+[[https://1.bp.blogspot.com/-o4ZNJA5JvAE/X99CIyrbSKI/AAAAAAAAMlc/OEiHIlT3LzAN-JukS_T373u9AHohA7CEACLcBGAsYHQ/s320/45.png]]
+
+2. Sebelum melakukan chgrp, buatlah grupnya terlebih dahulu.
 
 > addgroup training
 
 [[https://1.bp.blogspot.com/-j9EpJzA-5Ug/YAPsS6LnafI/AAAAAAAAMx8/OQVWLKyWU4QvyRtda1XO67MT2eg5UfpvQCLcBGAsYHQ/s320/1.png]]
 
-2. Kemudian masukan usernya kedalam group, pada gambar dibawah user sudah berada dalam grup tersebut.
+3. Kemudian masukan usernya kedalam group, pada gambar dibawah user sudah berada dalam grup tersebut.
 
 > adduser pongo(nama user) traininig(nama grup)
 
-[[
+[[https://1.bp.blogspot.com/-51ECSDeonEk/YAPsTiHMUpI/AAAAAAAAMyE/ClLbD3hGj6Y1MxlSoy2_2QKSGdlLS-cCgCLcBGAsYHQ/s320/2.png]]
 
 > adduser arrafi training
 
+[[https://1.bp.blogspot.com/-pfyBt_RiiOk/YAPIojMpIdI/AAAAAAAAMxM/2FzqXxHUeCkS6uDQaI1yIi9nb-WMC7THwCLcBGAsYHQ/s320/Screenshot_6.png]]
 
-
-3. Kemudian lakukan konfigurasi chgrp.
+4. Kemudian lakukan konfigurasi chgrp, setelah itu lihat apakah groupnya sudah terganti atau belom.
 
 > chgrp training codm
 
-4. Lihat group dari direktori tersebut, pada gambar dibawah groupnya sudah terganti.
-
-> ls -lah
+[[https://1.bp.blogspot.com/-BkCU20QdoHk/YBLV_i85p8I/AAAAAAAAM6c/PLFfXcTtz0c7OsSrG16I4Sg7Qz3cNn2mgCLcBGAsYHQ/s320/Screenshot_32.png]]
 
 # CHOWN
 
@@ -201,17 +203,25 @@ langkah-langkah
 
 1. sama seperti chgrp, chown juga harus menggunakan super user atau root.
 
+[[https://1.bp.blogspot.com/-o4ZNJA5JvAE/X99CIyrbSKI/AAAAAAAAMlc/OEiHIlT3LzAN-JukS_T373u9AHohA7CEACLcBGAsYHQ/s320/45.png]]
+
 2. Lakukan chown dengan menggunakan user lain.
 
 > chown pongo.pongo codm
+
+[[https://1.bp.blogspot.com/-BRS4-_28onc/YBLWAyERT9I/AAAAAAAAM7A/o_qunO58kPsh2A8aKvkUOiqj5JETka9NQCLcBGAsYHQ/s320/Screenshot_40.png]]
 
 3. Kemudian cek, pada gambar dibawah kepemilikannya sudah berganti dan untuk other tidak ada permission.
 
 > ls -lah
 
+[[https://1.bp.blogspot.com/-BRS4-_28onc/YBLWAyERT9I/AAAAAAAAM7A/o_qunO58kPsh2A8aKvkUOiqj5JETka9NQCLcBGAsYHQ/s320/Screenshot_40.png]]
+
 4. Kemudian uji dengan user sebelumnya dengan memasuki direktori tersebut.
 
 > cd codm
+
+[[https://1.bp.blogspot.com/-FSKKstZFzuw/YBLWA8aukwI/AAAAAAAAM7E/-Ysxdw24pVIg1eKZTWvsHDgN71ybkWL_QCLcBGAsYHQ/s320/Screenshot_41.png]]
 
 Ini disebabkan ke pemilikan dari direktori ini sudah berganti dan permission untuk other tidak ada atau 0.
 
