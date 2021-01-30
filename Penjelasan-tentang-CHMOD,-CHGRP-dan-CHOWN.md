@@ -111,11 +111,13 @@ Permission yang dimiliki adalah rw-r--r-- jika diubah menjadi 644 yag artinya us
 
 > su arrafi
 
-> chmod u+w cisco.txt
+> chmod o+w cisco.txt
 
-
+[[https://1.bp.blogspot.com/-4_cpVbJHTG0/YBLV9CoDIAI/AAAAAAAAM5U/g8pEAFsFaIMpaM7PhYijcFF5tKK3XRemgCLcBGAsYHQ/s320/Screenshot_16.png]]
 
 5. Cek permissionnya apakah sudah terganti? pada gambar dibawah permission pada file tersebut sudah berganti yaitu di bagian terakhir menjadi rw-.
+
+
 
 6. Uji coba dengan akun lain kemudian edit file tersebut lalu save.
 
@@ -123,9 +125,13 @@ Permission yang dimiliki adalah rw-r--r-- jika diubah menjadi 644 yag artinya us
 
 > nano cisco.txt
 
+[[https://1.bp.blogspot.com/-k3OqF_ua0oU/YBLV8eadxII/AAAAAAAAM5E/PkVmncNbK686OwLfjtY51zcsWXfhcacAwCLcBGAsYHQ/s320/Screenshot_12.png]]
+
 7. Save filenya lalu liat menggunakan perintah cat.
 
 > cat cisco.txt
+
+[[https://1.bp.blogspot.com/-FsdgLPS_Bys/YBLV9RYreAI/AAAAAAAAM5g/OPUghcRKlGA7B6zt_z81JmPoE76OyyAggCLcBGAsYHQ/s320/Screenshot_19.png]]
 
 File tersebut berhasil di edit karena permission dibagian other adalah rw- yaitu bisa melihat(read) dan mengubah(write).
 
@@ -135,17 +141,23 @@ Langkah-langkah
 
 1. Buat direktori baru kemudian isi direktori tersebut dengan file.
 
+[[https://1.bp.blogspot.com/-ZI-2vLcSG8c/YBLV9r-ZwmI/AAAAAAAAM5o/dxBV_mtRTLwvTUvQ1BMjsfDFUP87GXIKwCLcBGAsYHQ/s320/Screenshot_20.png]]
+
+[[https://1.bp.blogspot.com/-zvZVvqVRMo0/YBLV9_U8gqI/AAAAAAAAM5w/29KEgdK-H8A5J6t6FEd1mx4VUuN1z0I7gCLcBGAsYHQ/s320/Screenshot_21.png]]
+
 2. Setelah itu cek permission pada direktori dan file.
 
 > ls -lah
 
-3. Kemudian chmod menggunakan recursive pada user, group dan other.
+[[https://1.bp.blogspot.com/-GX-ZtVmywkY/YBLV9zZhWbI/AAAAAAAAM5s/McsWeVOZJTgsSD-HyxH387V_YAfhSfrqgCLcBGAsYHQ/s320/Screenshot_22.png]]
+
+3. Kemudian chmod menggunakan recursive pada user, group dan other. Kemudian lihat permissionnya.
 
 > chmod -R ugo+rwx trainingonline
 
-4. Kemudian lihat permission lagi pada direktori dan filenya.
-
 > ls -lah
+
+[[https://1.bp.blogspot.com/-5KAxYfn3_Pk/YBLV-ANyPtI/AAAAAAAAM50/_pvKmSO_hQc0sBVM2vurBS2i0EtBoO5tQCLcBGAsYHQ/s320/Screenshot_23.png]]
 
 Karena menggunakan -R(recursive) baik itu direktori atau isinya juga ikut terubah oleh chmod.
 
@@ -160,11 +172,17 @@ Langkah-langkah
 
 > addgroup training
 
+[[https://1.bp.blogspot.com/-j9EpJzA-5Ug/YAPsS6LnafI/AAAAAAAAMx8/OQVWLKyWU4QvyRtda1XO67MT2eg5UfpvQCLcBGAsYHQ/s320/1.png]]
+
 2. Kemudian masukan usernya kedalam group, pada gambar dibawah user sudah berada dalam grup tersebut.
 
 > adduser pongo(nama user) traininig(nama grup)
 
+[[
+
 > adduser arrafi training
+
+
 
 3. Kemudian lakukan konfigurasi chgrp.
 
