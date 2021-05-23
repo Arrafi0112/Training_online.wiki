@@ -1,6 +1,6 @@
 1. Sebelum di"start" pastikan adapter 1 adalah "bridge adapter".
 
-[[https://1.bp.blogspot.com/-PEFFVWlVS0o/X99CBAiP-ZI/AAAAAAAAMjQ/Q0aTMg_tbmIWF3DmwWzeMnNvMvpe_EH3QCLcBGAsYHQ/s320/11.png]]
+[[https://1.bp.blogspot.com/-PEFFVWlVS0o/X99CBAiP-ZI/AAAAAAAAMjQ/Q0aTMg_tbmIWF3DmwWzeMnNvMvpe_EH3QCLcBGAsYHQ/w640-h522/11.png]]
 
 2. Kemudian "start" virtual machine debian yang telah dibuat.
 
