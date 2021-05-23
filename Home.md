@@ -1,1 +1,1 @@
-Welcome to the Training_online wiki!
+Selamat datang di wiki yang berisikan hasil dari training online Linux & System Administration
