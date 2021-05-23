@@ -16,44 +16,44 @@
 
 5. Kemudian diintruksikan untuk memasukan file iso debiannya. Klik menu devices kemudian optical drive lalu cari file iso debian yang digunakan untuk mengisntall sebelumnya.
 
-[[https://1.bp.blogspot.com/-Zr5YtkEhxeA/X99CJdbVJUI/AAAAAAAAMlo/tnBTMWWoiokKcFcKPRbCwX51bOQacjx5ACLcBGAsYHQ/s320/48.png]]
+[[https://1.bp.blogspot.com/-Zr5YtkEhxeA/X99CJdbVJUI/AAAAAAAAMlo/tnBTMWWoiokKcFcKPRbCwX51bOQacjx5ACLcBGAsYHQ/w640-h178/48.png]]
 
-[[https://1.bp.blogspot.com/-l4x_W0fgNUo/X99CJvLO3aI/AAAAAAAAMls/o-_IjWWaTd8t3wo0Zqu0DetbEAsl9gejwCLcBGAsYHQ/s320/49.png]]
+[[https://1.bp.blogspot.com/-l4x_W0fgNUo/X99CJvLO3aI/AAAAAAAAMls/o-_IjWWaTd8t3wo0Zqu0DetbEAsl9gejwCLcBGAsYHQ/w640-h224/49.png]]
 
 6. Tekan "enter" lalu tunggu sampai proses penginstallan selesai.
 
-[[https://1.bp.blogspot.com/-3v8l-aq2SKA/X99CKKWr-nI/AAAAAAAAMl0/Lca_sonboQ4IqZGbIBVa8niFaVN7KoingCLcBGAsYHQ/s320/50.png]]
+[[https://1.bp.blogspot.com/-3v8l-aq2SKA/X99CKKWr-nI/AAAAAAAAMl0/Lca_sonboQ4IqZGbIBVa8niFaVN7KoingCLcBGAsYHQ/w640-h122/50.png]]
 
 7. Config "ifconfig" lalu cek ip pada enp0s3.
 
-[[https://1.bp.blogspot.com/-EdrYIhKxmYI/X99CKA1y3oI/AAAAAAAAMl4/KKTMG2VpjTUXIsMAXThSDXB9zYy6YQ3lwCLcBGAsYHQ/s320/51.png]]
+[[https://1.bp.blogspot.com/-EdrYIhKxmYI/X99CKA1y3oI/AAAAAAAAMl4/KKTMG2VpjTUXIsMAXThSDXB9zYy6YQ3lwCLcBGAsYHQ/w640-h260/51.png]]
 
 8. Jika masih mendapatkan ip bawaan dari dhcp lakukan config "ifconfig enp0s3 192.168.10.1/29"
 
-[[https://1.bp.blogspot.com/-4oR2zC_ylOM/X99CKgp_dWI/AAAAAAAAMl8/4uH4ylgE0GcJ_McSse3rQO0KZx53SSfvwCLcBGAsYHQ/s320/52.png]]
+[[https://1.bp.blogspot.com/-4oR2zC_ylOM/X99CKgp_dWI/AAAAAAAAMl8/4uH4ylgE0GcJ_McSse3rQO0KZx53SSfvwCLcBGAsYHQ/w640-h28/52.png]]
 
 9. Lalu lakukan config "ifconfig" lagi dan cek ip nya sudah diganti atau tidak.
 
-[[https://1.bp.blogspot.com/-8GZtVh6jiZM/X99CKthirpI/AAAAAAAAMmA/bC2L5Cpxv8oAv81fezzVSvX_kYdF9gtbACLcBGAsYHQ/s320/53.png]]
+[[https://1.bp.blogspot.com/-8GZtVh6jiZM/X99CKthirpI/AAAAAAAAMmA/bC2L5Cpxv8oAv81fezzVSvX_kYdF9gtbACLcBGAsYHQ/w640-h338/53.png]]
 
 10. Selanjutnya lakukan reboot pada virtual machinenya.
 
-[[https://1.bp.blogspot.com/-f4q31O9nCdk/X99CK2aG2gI/AAAAAAAAMmE/KKlQPdGx0X0KQaQKaLmxBg1yv0sJI289ACLcBGAsYHQ/s0/54.png]]
+[[https://1.bp.blogspot.com/-f4q31O9nCdk/X99CK2aG2gI/AAAAAAAAMmE/KKlQPdGx0X0KQaQKaLmxBg1yv0sJI289ACLcBGAsYHQ/w640-h54/54.png]]
 
 11. Apabila virtual machine kembali pada awal proses penginstallan, lakukan lah beberapa hal berikut:
 
-[[https://1.bp.blogspot.com/-QhltviIs7yg/X99CLe_tOJI/AAAAAAAAMmI/tBrNWwYq654kVPfqD0FAt6vKRSobWNyRQCLcBGAsYHQ/s320/55.png]]
+[[https://1.bp.blogspot.com/-QhltviIs7yg/X99CLe_tOJI/AAAAAAAAMmI/tBrNWwYq654kVPfqD0FAt6vKRSobWNyRQCLcBGAsYHQ/w640-h480/55.png]]
 
 * Klik menu "Devices" lalu klik "Optical Drives" kemudian pilih "Remove disk from virtual drive" dan klik "Force mount".
 
-[[https://1.bp.blogspot.com/-gb96mblEqTI/X99CLQBDBnI/AAAAAAAAMmM/Z4SHTPn-E4scSb415LEl2i-CAB-fLxJkwCLcBGAsYHQ/s320/56.png]]
+[[https://1.bp.blogspot.com/-gb96mblEqTI/X99CLQBDBnI/AAAAAAAAMmM/Z4SHTPn-E4scSb415LEl2i-CAB-fLxJkwCLcBGAsYHQ/w640-h282/56.png]]
 
-[[https://1.bp.blogspot.com/-zYGlC3zJZ0g/X99CLXrZ-4I/AAAAAAAAMmQ/m6YidAc8E-Ysu1pm8fmwgx9lwE_6z2jRACLcBGAsYHQ/s320/57.png]]
+[[https://1.bp.blogspot.com/-zYGlC3zJZ0g/X99CLXrZ-4I/AAAAAAAAMmQ/m6YidAc8E-Ysu1pm8fmwgx9lwE_6z2jRACLcBGAsYHQ/w640-h482/57.png]]
 
 * Selanjutnya pilih menu "machine" lalu klik "reset".
 
-[[https://1.bp.blogspot.com/-xwuvRFGcFYw/X99CL4FFuTI/AAAAAAAAMmU/smmjOU2Q0qUw2jj4x4FF2nvlAJl9vAayACLcBGAsYHQ/s320/58.png]]
+[[https://1.bp.blogspot.com/-xwuvRFGcFYw/X99CL4FFuTI/AAAAAAAAMmU/smmjOU2Q0qUw2jj4x4FF2nvlAJl9vAayACLcBGAsYHQ/w640-h374/58.png]]
 
 12. Jika sudah kembali seperti normal maka lakukan login.
 
-[[https://1.bp.blogspot.com/-QOhzQTrSvmI/X99CLwfJr8I/AAAAAAAAMmY/mbIUNjgLxFg9KHTBIdd-c9AnSoNh3qDBgCLcBGAsYHQ/s320/59.png]]
+[[https://1.bp.blogspot.com/-QOhzQTrSvmI/X99CLwfJr8I/AAAAAAAAMmY/mbIUNjgLxFg9KHTBIdd-c9AnSoNh3qDBgCLcBGAsYHQ/w640-h296/59.png]]
