@@ -1,3 +1,5 @@
+[[https://1.bp.blogspot.com/-Jmagvf4a3r4/X09gAJtP1EI/AAAAAAAAHoA/E-8oM1fuIiEz_7EDMc9lqNRjnBV-w9gkACLcBGAsYHQ/s0/debian.jpg]]
+
 Halo kawan kawan pada kali ini saya akan menjelaskan cara penginstallan sistem operasi debian menggunakan aplikasi virtualbox, sebelum memulainya saya akan menjelaskan tentang beberapa hal yang terkait dengan materi kali ini.
 
 #  Apa itu debian?
