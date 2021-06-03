@@ -32,19 +32,19 @@ Dynamic Host Configuration Protocol server akan membantu Anda mengecek apakah al
 
 1. Sebelum di"start" pastikan adapter 1 adalah "bridge adapter".
 
-[[https://1.bp.blogspot.com/-PEFFVWlVS0o/X99CBAiP-ZI/AAAAAAAAMjQ/Q0aTMg_tbmIWF3DmwWzeMnNvMvpe_EH3QCLcBGAsYHQ/s320/11.png]]
+[[https://1.bp.blogspot.com/-PEFFVWlVS0o/X99CBAiP-ZI/AAAAAAAAMjQ/Q0aTMg_tbmIWF3DmwWzeMnNvMvpe_EH3QCLcBGAsYHQ/w640-h522/11.png]]
 
 2. Kemudian "start" virtual machine debian yang telah dibuat.
 
-[[https://1.bp.blogspot.com/-aHMK-a0PvU0/X99CBxtVmWI/AAAAAAAAMjY/iy6H_U8X5-U3DU75THO8lMB-uN0vT4H9QCLcBGAsYHQ/s320/13.png]]
+[[https://1.bp.blogspot.com/-aHMK-a0PvU0/X99CBxtVmWI/AAAAAAAAMjY/iy6H_U8X5-U3DU75THO8lMB-uN0vT4H9QCLcBGAsYHQ/w640-h358/13.png]]
 
 3. Login dan gunakan super user.
 
-[[https://1.bp.blogspot.com/-o4ZNJA5JvAE/X99CIyrbSKI/AAAAAAAAMlc/OEiHIlT3LzAN-JukS_T373u9AHohA7CEACLcBGAsYHQ/s320/45.png]]
+[[https://1.bp.blogspot.com/-o4ZNJA5JvAE/X99CIyrbSKI/AAAAAAAAMlc/OEiHIlT3LzAN-JukS_T373u9AHohA7CEACLcBGAsYHQ/w640-h482/45.png]]
 
 4. Lakukan installasi net tools terlebih dahulu.
 
-[[https://1.bp.blogspot.com/-Iz0Vm7nMChA/X99CJeimWrI/AAAAAAAAMlk/7so-Tygj6nsYgmA2aeGhWyvrxcIfSHYtwCLcBGAsYHQ/s320/47.png]]
+[[https://1.bp.blogspot.com/-Iz0Vm7nMChA/X99CJeimWrI/AAAAAAAAMlk/7so-Tygj6nsYgmA2aeGhWyvrxcIfSHYtwCLcBGAsYHQ/w640-h34/47.png]]
 
 5. Kemudian diintruksikan untuk memasukan file iso debiannya. Klik menu devices kemudian optical drive lalu cari file iso debian yang digunakan untuk mengisntall sebelumnya.
 
