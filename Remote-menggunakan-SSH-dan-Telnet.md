@@ -69,3 +69,77 @@ Secure Shell adalah kepanjangan dari SSH yang merupakan sebuah protokol jaringan
 12. Jika sudah kembali seperti normal maka lakukan login.
 
 [[https://1.bp.blogspot.com/-QOhzQTrSvmI/X99CLwfJr8I/AAAAAAAAMmY/mbIUNjgLxFg9KHTBIdd-c9AnSoNh3qDBgCLcBGAsYHQ/w640-h296/59.png]]
+
+### SSH
+
+1. Lakukan penginstallan SSH
+
+> apt-get install ssh
+
+[[https://1.bp.blogspot.com/-xAyI1o0hXc0/YMtkYMGeEQI/AAAAAAAANO8/xOEZdBZAJ2In6ukzXA4lbb0c8_15NwBuwCLcBGAsYHQ/w640-h194/Screenshot_11.png]]
+
+2. Kemudian masuk ke konfigurasi ssh dan lihat port yang digunakan.
+
+> nano /etc/ssh/sshd_config
+
+[[https://1.bp.blogspot.com/-ioqS5KCZbPg/YMtiHRLiZJI/AAAAAAAANNM/V-4wWTv4U7A1iuorkBNiFuZBQ3kDxtivQCLcBGAsYHQ/w640-h41/Screenshot_1.png]]
+
+[[https://1.bp.blogspot.com/-Q9o7zssEiZ0/YMtiIEndEFI/AAAAAAAANNY/l-2koaNEyooBsssaXoB-9dkNvcPyMDcgACLcBGAsYHQ/w640-h302/Screenshot_3.png]]
+
+3. Masih di dalam konfigurasi ssh, tambahkan PermitRootLogin Yes di bagian authentication.
+
+[[https://1.bp.blogspot.com/-hupoLivHE_8/YMtiIanhZsI/AAAAAAAANNc/jmJJK58uIcsEVQ6NB3Mq1eVOLGNVd8FCgCLcBGAsYHQ/w640-h278/Screenshot_4.png]]
+
+4. Kemudian restart layanan ssh.
+
+> /etc/init.d/ssh restart
+
+[[https://1.bp.blogspot.com/-D5kNuiPXL5U/YMtiIhpitSI/AAAAAAAANNg/sZNbFKfKMW4njeyTUqsVere9_5uY3rgzgCLcBGAsYHQ/w640-h86/Screenshot_5.png]]
+
+5. Sebelum melakukan pengujian pastikan client sudah mendapatkan IP yang masih satu segment dengan SSH Server.
+
+> ifconfig
+
+[[https://1.bp.blogspot.com/-VnLiR_pYeE4/YMtiH6w1vcI/AAAAAAAANNU/8ufB7AjpMosTIPn0kre3Odn9-Ysi5ycvwCLcBGAsYHQ/w640-h314/Screenshot_10.png]]
+
+6. Lakukan pengujian terhadap dengan memasukan IP Address yang dimiliki SSH Servernya.
+
+> ssh -l arrafi 192.168.43.14
+
+[[https://1.bp.blogspot.com/-mf4pLzPQXYY/YMtiJlEqnXI/AAAAAAAANNs/cu-LQLKlX14fhCswmY-3HpknZDbh_Ru6QCLcBGAsYHQ/w640-h236/Screenshot_8.png]]
+
+Bisa dilihat pada gambar diatas kalau client sudah bisa login menggunakan SSH.
+
+### Telnet
+
+1. Lakukan penginstallan telnet
+
+> apt-get install telnetd
+
+[[https://1.bp.blogspot.com/-dARApd3bWeU/YMt6fZlcSbI/AAAAAAAANQA/vlqmHu-pTLc_ZG-RyN0W_PlnBj6QiDY5wCLcBGAsYHQ/w640-h30/Screenshot_12.png]]
+
+2. Kemudian cek paket telnet untuk memastikan apakah paket telnetnya sudah terinstall atau belum. Pada ambar dibawah telnetnya sudah terinstall.
+
+[[https://1.bp.blogspot.com/-jvwfFVDVZ6g/YMtifOryjdI/AAAAAAAANOM/E2I4w0LhebkhutFXYK1aWf-PEYY1oceZwCLcBGAsYHQ/w640-h94/Screenshot_1.png]]
+
+3. Aktikan terlebih dahulu fitur telnet untuk melakukan remote telnet melalui windows masuk ke Apps & features > Turn Windows Features on or off > Telnet Client
+
+[[https://1.bp.blogspot.com/-TELplleIx_A/YMtifSFZtCI/AAAAAAAANOQ/p4BDOPOvN6E6qzLa3cCUrQ-0DA6GyGvFgCLcBGAsYHQ/w640-h558/Screenshot_3.png]]
+
+[[https://1.bp.blogspot.com/-VKfd7z3l1zU/YMtigtXQgZI/AAAAAAAANOc/ZPnoXdxXD_UE4Y2LCUD5WY2jag4A8krqACLcBGAsYHQ/w640-h478/Screenshot_4.png]]
+
+[[https://1.bp.blogspot.com/-K6daMTihEvI/YMtigS1R4rI/AAAAAAAANOY/TYOChxcpHKYKTLf7UEetNKJfWSvbHVRVgCLcBGAsYHQ/w640-h572/Screenshot_5.png]]
+
+4. Kemudian lakukan koneksikan dengan menggunakan nama host atau IP.
+
+Hostname 
+
+[[https://1.bp.blogspot.com/-fhfGMYq9UGc/YMtig9SeBfI/AAAAAAAANOg/zWMCZLU9cK4t45MEqsL3TJ2uKZHvYclLQCLcBGAsYHQ/w640-h288/Screenshot_6.png]]
+
+IP
+
+[[https://1.bp.blogspot.com/-VyLi1cCYN-c/YMtihdT3z-I/AAAAAAAANOk/09SAknnsS9UVVATwW04w9MFesLfSX_fLwCLcBGAsYHQ/w640-h282/Screenshot_7.png]]
+
+* IP pada gambar diatas berbeda dengan sebelumnya berubah karen terjadi kesalahan dan pada akhirnya mengganti IP dengan konfigurasi ifconfig.
+
+
