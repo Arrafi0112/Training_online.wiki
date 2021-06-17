@@ -65,8 +65,8 @@ bq. \\20.20.20.20
 
 10. Klik kemudian masukan user dan password yang telah dibuat.
 
-[[https://1.bp.blogspot.com/-8Z84X83y5lM/YMjZO3CyR9I/AAAAAAAANKk/yBz8N4SpWh842WKUl4Nqoo0VO-1KK0fJQCLcBGAsYHQ/s320/Screenshot_10.png]]
+[[https://1.bp.blogspot.com/-wDFE4CP7nFo/YMjZOr3USCI/AAAAAAAANKg/hNpLmnERpwgPZKsErn2pNDQniYP2JSO8QCLcBGAsYHQ/w640-h533/Screenshot_11.png]]
 
 11. Lakukan percobaan dengan meng-copy file ke directory samba tadi jika berhasil maka konfigurasi file servernya telah berhasil.
 
-[[https://1.bp.blogspot.com/-2LrRlmXfRkQ/YMjZPSZr3UI/AAAAAAAANKs/vy4TvOt_JPMawwTCiqXmrDRGymLegeUwACLcBGAsYHQ/s320/Screenshot_12.png]]
+[[https://1.bp.blogspot.com/-2LrRlmXfRkQ/YMjZPSZr3UI/AAAAAAAANKs/vy4TvOt_JPMawwTCiqXmrDRGymLegeUwACLcBGAsYHQ/s16000/Screenshot_12.png]]
