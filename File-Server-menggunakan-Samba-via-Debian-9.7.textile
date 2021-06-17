@@ -1,0 +1,36 @@
+[[https://1.bp.blogspot.com/-Jmagvf4a3r4/X09gAJtP1EI/AAAAAAAAHoA/E-8oM1fuIiEz_7EDMc9lqNRjnBV-w9gkACLcBGAsYHQ/s0/debian.jpg]]
+
+Halo kawan kawan pada kali ini saya akan menjelaskan cara installasi DHCP Server pada debian 9.7
+
+1. Lakukan penginstallan samba lalu ketik y untuk melanjutnkan penginstallan.
+
+bq. apt-get install samba
+
+[[https://1.bp.blogspot.com/-VM-wGa_Slug/YMjZO3r3mFI/AAAAAAAANKo/rBeZyABBLm87Vh1aPl_BPenKiMO1b8hiQCLcBGAsYHQ/s16000/Screenshot_1.png]]
+
+2. Masukan cd atau iso debian-nya kemudian enter untuk melanjutkan penginstallan.
+
+[[https://1.bp.blogspot.com/-URT1VQLczXg/YMjZPgh2C2I/AAAAAAAANKw/p4X4bnpGM1UpNf49yI1hGtx_-6k9WUuWwCLcBGAsYHQ/w640-h58/Screenshot_2.png]]
+
+3. Jika sudah terinstall, masuk ke directory home kemudian buat directory baru untuk dikonfigurasi file server dan berikan permission penuh yaitu 777.
+
+bq. cd /home
+
+bq. mkdir SambaServer
+
+bq. chmod 777 SambaServer
+
+[[https://1.bp.blogspot.com/-H9-4pdin_aI/YMjZPqJONQI/AAAAAAAANK0/LyHHxQm8LNYdoPSVUkf0pTsSV9WopUVgwCLcBGAsYHQ/w640-h102/Screenshot_3.png]]
+
+4. Selanjutnya masuk ke konfigurasi samba lalu tambahkan directory yang tadi dibuat lalu berikan permission sesuai dengan kebutuhan.
+
+bq. nano /etc/samba/smb.conf
+
+bq. [SambaServer]
+path = /home/SambaServer
+security = user
+valid user = arrafi
+browseable = yes
+writeable = yes
+guest ok = no
+readonly = no
