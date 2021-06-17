@@ -26,6 +26,8 @@ bq. chmod 777 SambaServer
 
 bq. nano /etc/samba/smb.conf
 
+[[https://1.bp.blogspot.com/-nlZQSvUbT8Q/YMjZQGqTXmI/AAAAAAAANK8/Yzmh4d75o5IHrjMqySqyzWFWOLsPbo1wQCLcBGAsYHQ/w640-h44/Screenshot_5.png]]
+
 bq. [SambaServer]
 path = /home/SambaServer
 security = user
@@ -34,3 +36,37 @@ browseable = yes
 writeable = yes
 guest ok = no
 readonly = no
+
+[[https://1.bp.blogspot.com/-gSH-oHqgQBQ/YMjZP7gUAUI/AAAAAAAANK4/MM9RIKtsn8cT28nLkvPOph8URSzLJd0nwCLcBGAsYHQ/w640-h309/Screenshot_4.png]]
+
+5. Kemudian lakukan konfigurasi password untuk valid user yang dikonfigurasi tadi.
+
+bq. smbpasswd -a arrafi
+
+[[https://1.bp.blogspot.com/--WeAC94Bt8o/YMjZQWRYFcI/AAAAAAAANLA/cpEZOtTZ8F4EU1JDTAqFr_RtBlGQ0o-zgCLcBGAsYHQ/w640-h136/Screenshot_6.png]]
+
+6. Lakukan restart pada layanan samba.
+
+bq. /etc/init.d/samba restart
+
+[[https://1.bp.blogspot.com/-0KN2UojdWHE/YMjZQuwMoWI/AAAAAAAANLE/96KUno9ELSIsZW5Q9fcb00-YW8D5OvUkwCLcBGAsYHQ/w640-h72/Screenshot_7.png]]
+
+7. Kemudian lakukan pengetes-an, sebelum melakukan pengetes-an pastikan server sudah terkonfigurasi DHCP dan client jug sudah mendapatkan IP DHCP-nya.
+
+8. Buka File manajer pada client lalu masukan IP DHCP si server.
+
+bq. \\20.20.20.20
+
+[[https://1.bp.blogspot.com/-TnEOXFgVO6c/YMjZQgslJfI/AAAAAAAANLI/axVUHKEkDns6bI1hlGYlAYLkZD89rWB4gCLcBGAsYHQ/w640-h232/Screenshot_8.png]]
+
+9. Jika konfigurasi benar maka akan muncul directory yang sudah dikonfigurasi Samba.
+
+[[https://1.bp.blogspot.com/-y6UhGKvaxq4/YMjZRInte2I/AAAAAAAANLM/IoJA5cHe17w8TzbkcOYcKcbmAnEsjyOcgCLcBGAsYHQ/w640-h280/Screenshot_9.png]]
+
+10. Klik kemudian masukan user dan password yang telah dibuat.
+
+[[https://1.bp.blogspot.com/-8Z84X83y5lM/YMjZO3CyR9I/AAAAAAAANKk/yBz8N4SpWh842WKUl4Nqoo0VO-1KK0fJQCLcBGAsYHQ/s320/Screenshot_10.png]]
+
+11. Lakukan percobaan dengan meng-copy file ke directory samba tadi jika berhasil maka konfigurasi file servernya telah berhasil.
+
+[[https://1.bp.blogspot.com/-2LrRlmXfRkQ/YMjZPSZr3UI/AAAAAAAANKs/vy4TvOt_JPMawwTCiqXmrDRGymLegeUwACLcBGAsYHQ/s320/Screenshot_12.png]]
