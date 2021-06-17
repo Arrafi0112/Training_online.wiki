@@ -2,6 +2,8 @@
 
 Halo kawan kawan pada kali ini saya akan menjelaskan cara installasi Database Server pada debian 9.7
 
+### Langkah - langkah
+
 1. Lakukan update pada repo debiannya.
 
 > apt-get update
