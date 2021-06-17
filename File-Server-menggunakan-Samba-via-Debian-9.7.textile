@@ -53,6 +53,8 @@ bq. /etc/init.d/samba restart
 
 7. Kemudian lakukan pengetes-an, sebelum melakukan pengetes-an pastikan server sudah terkonfigurasi DHCP dan client jug sudah mendapatkan IP DHCP-nya.
 
+[[https://1.bp.blogspot.com/-3SO-D7oH7Wo/YMtfSMFkShI/AAAAAAAANL4/kW58Euk-uqgpaUxj0cklE5wOAsQv5vDQACLcBGAsYHQ/s320/Screenshot_1.png]]
+
 8. Buka File manajer pada client lalu masukan IP DHCP si server.
 
 bq. \\20.20.20.20
