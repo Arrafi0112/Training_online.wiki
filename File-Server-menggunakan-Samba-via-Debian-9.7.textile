@@ -2,6 +2,23 @@
 
 Halo kawan kawan pada kali ini saya akan menjelaskan cara installasi File Server pada debian 9.7
 
+*Pengertian File Server*
+File server merupakan komputer terpasang ke jaringan yang bertujuan untuk mengakses lokasi berbagi penyimpanan file komputer atau disk. Seperti foto, dokumen, suara, video, juga file-file yang lainnya yang dapat diakses oleh workstation yang ada pada jaringan komputer.
+
+*Apa itu Samba*
+Samba Server merupakan sebuah protokol yang dikembangkan di Sistem Operasi Linux untuk melayani permintaan pertukaran data antara mesin Ms. Windows dan Linux.
+
+Keunggulan dari samba adalah
+* Gratis atau free
+* Tersedia untuk berbagai macam platform
+* Mudah dikonfigurasi oleh administrator
+* Sudah terhubung langsung dengan jaringan
+* Mudah dikonfigurasi sesuai dengan kebutuhan administrator
+* Mempunyai performa yang maksimal.dan jarang ditemui masalah dalam penggunaannya di  jaringan
+* Dapat diandalkan karena jarang terjadi kesalahan.
+
+*Konfigurasi*
+
 1. Lakukan penginstallan samba lalu ketik y untuk melanjutnkan penginstallan.
 
 bq. apt-get install samba
