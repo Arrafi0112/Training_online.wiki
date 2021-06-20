@@ -1,0 +1,121 @@
+[[https://1.bp.blogspot.com/-Jmagvf4a3r4/X09gAJtP1EI/AAAAAAAAHoA/E-8oM1fuIiEz_7EDMc9lqNRjnBV-w9gkACLcBGAsYHQ/s0/debian.jpg]]
+
+Halo kawan kawan pada kali ini saya akan menjelaskan cara installasi File Server pada debian 9.7
+
+*Pengertian Mail Server*
+
+Mail server adalah sebuah program berbasis cloud computing dalam layanan internet yang digunakan untuk melayani pengiriman atau penerimaan email via jaringan server mail yang sama.
+
+*Apa itu PostFix dan Dovecot*
+
+Postfix adalah MTA, atau Mail Transfer Agent. Ia menerima surat dari dunia luar dan dari sumber-sumber lokal, dan merutekannya ke tujuannya. Sedangkan dovecot adalah perangkat lunak antarmuka kotak surat. Secara khusus, ini memungkinkan pengguna untuk mengakses kotak surat mereka menggunakan antarmuka IMAP.
+
+*Konfigurasi*
+
+1. Sebelum memulai konfigurasi pastikan debiannya sudah terkonfigurasi DNS dan terinstall apache.
+
+2. Masuk ke konfigurasi /etc/bind/db.arrafi.com(db.local) kemudian tambahkan DNS Mail dan IP untuk DNS Mailnya.
+
+bq. @ IN MX 10 mail.arrafi.com.
+bq. @ IN A  20.20.20.20
+
+[[https://1.bp.blogspot.com/-mgpLIt85D9s/YM4w4IRGlYI/AAAAAAAANRw/8VS7CPg-BtATCjzwESfdtnjxKlf0uKSQQCLcBGAsYHQ/w640-h368/Screenshot_12.png]]
+
+3. Selanjutnya masuk ke konfigurasi /etc/bind/db.20(db.127) dan tambahkan DNS Mail seperti sebelumnya.
+
+bq. 20 IN PTR mail.arrafi.com.
+
+[[https://1.bp.blogspot.com/-rlDxiNmeTRI/YM4w4a0okQI/AAAAAAAANR0/G9xK-6ehXjwDqxULM8HOOrP6uiUkFo02QCLcBGAsYHQ/w640-h310/Screenshot_13.png]]
+
+4. Test terhadap Mail DNSnya menggunakan command dig.
+
+bq. dig mail.arrafi.com
+
+[[https://1.bp.blogspot.com/-ZoS9QF3PufI/YM4w4luTEII/AAAAAAAANR4/UVPlVfcxi5g-x6hpJ9w3iDmjIHGN0WJeQCLcBGAsYHQ/w640-h498/Screenshot_14.png]]
+
+5. Selanjutnya lakukan ping terhadap Mail DNS.
+
+bq. ping mai.arrafi.com
+
+[[https://1.bp.blogspot.com/-KwYIRTHzJkg/YM4w5MZk_1I/AAAAAAAANR8/ToDk1jj8cQURbDbMxLxARXK0cMABZqgIwCLcBGAsYHQ/w640-h190/Screenshot_15.png]]
+
+6. Lakukan penginstallan terhadap PostFix dan Dovecot.
+
+bq. apt-get install postfix dovecot-pop3d dovecot-imapd
+
+[[https://1.bp.blogspot.com/-oYg3Rz3UnZo/YM4w5czm55I/AAAAAAAANSE/DV5fVrptk0gn72m3MdsBj5t5E1A8WG8fACLcBGAsYHQ/w640-h246/Screenshot_17.png]]
+
+7. Kemudian tampilan akan berubah seperti pada pada gambar dibawah lalu pilih internet site.
+
+[[https://1.bp.blogspot.com/-OfU1MZCLRd0/YM4w57whcGI/AAAAAAAANSI/5NKCzOB0RNgwpK4iQqVnNJQoUHC8dd3sgCLcBGAsYHQ/w640-h438/Screenshot_18.png]]
+
+8. Masukan Mail DNS yang tadi sudah dikonfigurasi.
+
+[[https://1.bp.blogspot.com/-79_EXGhi2eo/YM4w5zdz3XI/AAAAAAAANSM/LHf6PpU1A0Y9oH1nZZkcFeEfsbMLITtwQCLcBGAsYHQ/w640-h480/Screenshot_19.png]]
+
+9. Masukan DVD 2 debiannya ini dikarena sebelumnya sudah saya sudah memasukan dvd 2-3 maka nanti akan diminta untuk memasukan dvd 2.
+
+[[https://1.bp.blogspot.com/-QQ1-7pOlrao/YM4w6sMb4OI/AAAAAAAANSU/CTVYLIQ_ADMpaETjSocsz-54dx1-Km3uQCLcBGAsYHQ/w640-h44/Screenshot_20.png]]
+
+10. Kemudian lihat pada konfigurasi /etc/postfix/main.cf kemudian lihat pada myhostname dan mydestination apakah sudah sesuai dengan konfigurasi yang diinginkan.
+
+bq. nano /etc/postfix/main.cf
+
+[[https://1.bp.blogspot.com/-2R2g1GbGuVU/YM4w6qaAUPI/AAAAAAAANSY/GBxw5yw07ZEWjXea6gXUKTKU_PnBLSPsQCLcBGAsYHQ/w640-h36/Screenshot_21.png]]
+
+[[https://1.bp.blogspot.com/-c39oYFqstBw/YM4w66CYZVI/AAAAAAAANSc/_R8RXQC77sYoQyp2F3g98kFpKU2EGCmkwCLcBGAsYHQ/w640-h396/Screenshot_22.png]]
+
+11. Lakukan restart terhadap PostFix.
+
+bq. /etc/init.d/postfix restart
+
+[[https://1.bp.blogspot.com/-BB9NxDPj4ow/YM4w7fRO4mI/AAAAAAAANSg/ThyzeWfQ78YYAi89ejkTAy6r1yJx7K9wQCLcBGAsYHQ/w640-h76/Screenshot_23.png]]
+
+12. Kemudian tambahkan 2 user baru.
+
+bq. adduser budi
+
+[[https://1.bp.blogspot.com/-NxyC5DhHA6g/YM4w7UYT3tI/AAAAAAAANSk/MaenMQUst_8Ybx5yxdiyus9wz9ehtmjzQCLcBGAsYHQ/w640-h418/Screenshot_24.png]]
+
+bq. adduser andi
+
+[[https://1.bp.blogspot.com/-p7Dg9Fd4L9E/YM4w744FJCI/AAAAAAAANSo/6HWSF4eKTLMF9i6OhHVReMiqdlug-jUBACLcBGAsYHQ/w640-h450/Screenshot_25.png]]
+
+13. Kemudian lakukan uji coba telnet
+
+bq. telnet mail.arrafi.com 25
+
+bq. mail from:budi
+bq. rcpt to:andi
+bq. data
+bq. Test
+bq. .
+bq. quit
+
+[[https://1.bp.blogspot.com/-aR-dmyPldiU/YM76YJwE0mI/AAAAAAAANT4/MkswNWzMnjAXreR3n3eQ14y3nMW4yo09ACLcBGAsYHQ/w640-h472/Screenshot_30.png]]
+
+* mail from : user yang mengirimkan pesan
+* rcpt to : user yang menerima pesan
+* data : merupakan bentuk pesan yang dikirm
+* test : isi dari data yang akan dikirimkan
+
+dan jika ingin mengakhiri pesan harus dengan tanda titik dibawahnya.
+
+14. Selanjutnya lihat hasil mail servernya.
+
+bq. telnet mail.arrafi.com 110
+
+bq. user andi
+bq. pass 123
+bq. stat
+bq. retr 2
+bq. quit
+
+[[https://1.bp.blogspot.com/-LFlSPNcKGaQ/YM8B_o_lVxI/AAAAAAAANUE/kFfaUJuWh40etavDVqkQq1DuH8tqoNy2QCLcBGAsYHQ/w640-h580/Screenshot_31.png]]
+
+* user andi : user yang menerima pesan
+* pass 123 : merupakan password dari user penerima
+* stat : status mail masuk
+* retr 2: pesan ke berapa yang akan dilihat
+
+Bisa dilihat diatas bahwa pesan test tadi masuk ke user andi atau user penerima yang artinya konfigurasi mail server berhasil...
