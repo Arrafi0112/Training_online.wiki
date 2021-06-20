@@ -1,0 +1,83 @@
+1. Pastikan pada network virtual machine menggunakan bridge adapter pada adapter 1 dan host only pada adapter 2
+
+[[https://1.bp.blogspot.com/-3NPt3JZM8Jk/YM8RvwP9V9I/AAAAAAAANVk/k3hY6jIcf-IZXdrSz76oABIz33nLdiCfgCLcBGAsYHQ/w640-h62/Screenshot_32.png]]
+
+2. Login menggunakan user root
+
+[[https://1.bp.blogspot.com/-o6iN6JXA2p4/YM8G0fOpwPI/AAAAAAAANUs/BK5ni2nFzPA0Rg8B4-SXAF-wEa4OdgJOACLcBGAsYHQ/w640-h218/Screenshot_2.png]]
+
+3. Kemudian masuk ke /etc/network/interfaces kemudian konfigurasi IP Static pada enp0s8 atau adapter host only
+
+bq. nano /etc/network/interfaces
+
+[[https://1.bp.blogspot.com/-F5-S1GkeeH4/YM8G1KatNLI/AAAAAAAANU0/PedT4bT4i-cFeo57bth_wC6MucUqjXkhwCLcBGAsYHQ/w640-h36/Screenshot_4.png]]
+
+bq. allow-hotplug enp0s8
+bq. iface enp0s8 inet static
+bq.	address 20.20.20.20/24
+bq.	gateway 20.20.20.1
+
+[[https://1.bp.blogspot.com/-HjUMPl7tLng/YM8G0xhc31I/AAAAAAAANUw/94z2It2nizAR6c4ynY0iss0lrG3IDPUoQCLcBGAsYHQ/w640-h354/Screenshot_3.png]]
+
+4. Lakukan penginstallan DHCP Server
+
+bq. apt-get install isc-dhcp-ldap
+
+[[https://1.bp.blogspot.com/-xMaqRs5UGlQ/YM8G1ZKnvMI/AAAAAAAANU8/mWeBuyjFA2Iee2cMdUomNXLuQUUv8yyqwCLcBGAsYHQ/w640-h34/Screenshot_5.png]]
+
+5. Masuk ke directori dhcp kemudian buat backup untuk konfigurasi dhcp
+
+bq. cd /etc/dhcp
+bq. cp dhcpd.conf dhcpd.conf.backup
+
+[[https://1.bp.blogspot.com/-mHADqVRJ_R4/YM8G1uvi_7I/AAAAAAAANU4/pvt6e_U3DdYjW6clA9-TNeS6JDfo3C2PQCLcBGAsYHQ/w640-h58/Screenshot_6.png]]
+
+6. Kemudian masuk ke konfigurasi dhcp.
+
+bq. nano dhcpd.conf
+
+[[https://1.bp.blogspot.com/-jhBsVA3IB9U/YM8G19Q0iPI/AAAAAAAANVA/8vTL5H5gncQmlXOdrTt2njkRy9MM6jZ6gCLcBGAsYHQ/w640-h43/Screenshot_7.png]]
+
+7. Kemudian masukan IP Subnet, Range, Gateway sesuai dengan kebutuhan.
+
+[[https://1.bp.blogspot.com/-2iSuZeVEMjU/YM8G2QBa6zI/AAAAAAAANVE/4a_Olz7omkMW7gjt73BuVXfP_M6P8jBFgCLcBGAsYHQ/w640-h216/Screenshot_8.png]]
+
+8. Selanjutnya masuk ke konfigurasi /etc/default/isc-dhcp-server kemudian masukan enp0s8 pada interfacev4.
+
+bq. nano /etc/default/isc-dhcp-server
+
+[[https://1.bp.blogspot.com/-EU-2tOjcFrE/YM8GyF5ApMI/AAAAAAAANUM/7-J_OTW9SD0ZILZgEH8tjAQmYNe57WXKwCLcBGAsYHQ/w640-h34/Screenshot_10.png]]
+
+[[https://1.bp.blogspot.com/-cLtorVTcs90/YM8GyBkq6sI/AAAAAAAANUU/n0YmuaKMbPIdf7FxsuZ6zmljZD7WK8fOgCLcBGAsYHQ/w640-h340/Screenshot_11.png]]
+
+9. Kemudian lakukan restart terhadap dhcp server.
+
+bq. /etc/init.d/isc-dhcp-server restart
+
+[[https://1.bp.blogspot.com/-66VTe7I3rCU/YM8GzfwhNPI/AAAAAAAANUc/TzkDU1jwsvgIZn5yo9CK1lRzIesWpIN6wCLcBGAsYHQ/w640-h56/Screenshot_13.png]]
+
+10. coba cek IP DHCP pada client
+
+[[https://1.bp.blogspot.com/-4DHP-nHJoJE/YM8RvzCKjCI/AAAAAAAANVo/fghnd5gr3O48CYYzKAnoz_7HHDbuze3-gCLcBGAsYHQ/w640-h136/Screenshot_33.png]]
+
+[[https://1.bp.blogspot.com/-oZgY0TIMyc8/YM8GyMZkfrI/AAAAAAAANUQ/A4DDW93f9WwIQ4RowdgaYBzv8u9ooRlKQCLcBGAsYHQ/w528-h640/Screenshot_1.png]]
+
+11. Lihat list DHCPnya
+
+bq.dhcp-lease-list
+
+[[https://1.bp.blogspot.com/-UmjxDvFaWZg/YM8TEyW-VFI/AAAAAAAANV8/-z-mg_X_PGoq5LzAArqsjLlrtf7vR5uFQCLcBGAsYHQ/w640-h98/Screenshot_54.png]]
+
+12. Selanjutnya masuk ke konfurasi dhcp di /etc/dhcp/dhcpd.conf kemudian lakukan konfigurasi host fantasia
+
+[[https://1.bp.blogspot.com/-jhBsVA3IB9U/YM8G19Q0iPI/AAAAAAAANVA/8vTL5H5gncQmlXOdrTt2njkRy9MM6jZ6gCLcBGAsYHQ/w640-h43/Screenshot_7.png]]
+
+Masukan MAC Address atau Physical Address dari Hostonly (pada bagian ini sensitif dengan huruf besar dan kecil pastikan address yang dimasukan sama persis) kemudian masukan IP Host fantasianya.
+
+[[https://1.bp.blogspot.com/-PRTLJMF80eU/YM8G0aCwbII/AAAAAAAANUo/F7bVAMdz8xA8_qK2D5cVEZSaCLewWDq8QCLcBGAsYHQ/w640-h159/Screenshot_16.png]]
+
+13. Kemudian cek pada clientnya lagi (MAC Addressnya berbeda dari gambar sebelumnya dikarenakan saya harus mengganti Adapter karena masalah).
+
+[[https://1.bp.blogspot.com/-WOSIzAAmN2M/YM8Gz8_D_yI/AAAAAAAANUk/ZAuKS_OQOFc45KJhsPZvyi544KZ6Enl9gCLcBGAsYHQ/w530-h640/Screenshot_15.png]]
+
+pada gambar diatas client mendapatkan IP Host fantasianya.
