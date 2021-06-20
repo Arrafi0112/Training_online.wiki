@@ -1,3 +1,12 @@
+[[https://1.bp.blogspot.com/-Jmagvf4a3r4/X09gAJtP1EI/AAAAAAAAHoA/E-8oM1fuIiEz_7EDMc9lqNRjnBV-w9gkACLcBGAsYHQ/s0/debian.jpg]]
+
+Halo kawan kawan pada kali ini saya akan menjelaskan cara installasi DHCP Server pada debian 9.7
+
+*Apa itu Host fantasia*
+Merupakan konfigurasi untuk menentukan IP yang akan diberikan ke client dengan memasukan MAC Address dari client.
+
+*Konfigurasi :*
+
 1. Pastikan pada network virtual machine menggunakan bridge adapter pada adapter 1 dan host only pada adapter 2
 
 [[https://1.bp.blogspot.com/-3NPt3JZM8Jk/YM8RvwP9V9I/AAAAAAAANVk/k3hY6jIcf-IZXdrSz76oABIz33nLdiCfgCLcBGAsYHQ/w640-h62/Screenshot_32.png]]
